@@ -1,0 +1,21 @@
+{
+  "name": "solopreneur-os-bakery",
+  "version": "2.0.0",
+  "description": "Solopreneur OS - Bakery Management System (React + Vite + Tailwind + Recharts + Express)",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c blue,cyan \"node server/index.js\" \"npm --prefix client run dev\"",
+    "server": "node server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test": "node --test tests/engine.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,2087 @@
+{
+  "rawText": "Date: Wednesday, 16 December 2026.\n\n1. 09:02 Anjali: Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!\n2. 09:15 Rohit: need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri\n3. 09:40 Farhan: Same as last time pls\n4. 10:05 Kavya: 2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies\n5. 10:30 Sneha: Do you do gluten free?\n6. 11:10 Rohit: sorry make the cupcakes 12 not 6\n7. 11:45 Imran: one and a half kg red velvet, tomorrow, pickup\n8. 12:20 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala\n9. 13:05 Anjali: Meera cancel my order please, plans changed\n10. 14:30 Kiran: 1 kg chocolate cake today 7pm deliver possible?\n11. 15:00 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala\n12. 16:10 Kavya: Paid 1000 advance on GPay\n13. 17:00 Imran: Can you make it 2 kg instead?\n14. 17:20 Neha: 1 kg choco truffle tomorrow pls, delivery JP Nagar\n15. 17:45 Rohit: Paid full amount",
+  "defaultDate": "2026-12-16",
+  "updatedAt": "2026-12-17T09:25:24.042Z",
+  "generatedAt": "2026-12-17T09:25:24.047Z",
+  "messages": [
+    {
+      "messageId": 1,
+      "rawLine": "1. 09:02 Anjali: Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+      "msgDate": "2026-12-16",
+      "msgTime": "09:02",
+      "timestamp": "2026-12-16T09:02:00",
+      "timestampMs": 1797411720000,
+      "sender": "Anjali",
+      "body": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-17",
+      "targetTime": null,
+      "timeWindow": "evening",
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "tomorrow",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 2,
+      "rawLine": "2. 09:15 Rohit: need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+      "msgDate": "2026-12-16",
+      "msgTime": "09:15",
+      "timestamp": "2026-12-16T09:15:00",
+      "timestampMs": 1797412500000,
+      "sender": "Rohit",
+      "body": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 0.5,
+          "unit": "kg",
+          "eggless": true,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 6,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-18",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "HSR",
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "fri",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 3,
+      "rawLine": "3. 09:40 Farhan: Same as last time pls",
+      "msgDate": "2026-12-16",
+      "msgTime": "09:40",
+      "timestamp": "2026-12-16T09:40:00",
+      "timestampMs": 1797414000000,
+      "sender": "Farhan",
+      "body": "Same as last time pls",
+      "intent": "uncertain",
+      "items": [],
+      "modifications": [],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Previous order history unknown — ask customer for items, quantity, date & delivery/pickup"
+      ],
+      "notes": "Unknown previous order reference",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 4,
+      "rawLine": "4. 10:05 Kavya: 2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+      "msgDate": "2026-12-16",
+      "msgTime": "10:05",
+      "timestamp": "2026-12-16T10:05:00",
+      "timestampMs": 1797415500000,
+      "sender": "Kavya",
+      "body": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 2,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        },
+        {
+          "product": "Brownie",
+          "category": "item",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-17",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Jayanagar 4th block",
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "tomorrow",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 5,
+      "rawLine": "5. 10:30 Sneha: Do you do gluten free?",
+      "msgDate": "2026-12-16",
+      "msgTime": "10:30",
+      "timestamp": "2026-12-16T10:30:00",
+      "timestampMs": 1797417000000,
+      "sender": "Sneha",
+      "body": "Do you do gluten free?",
+      "intent": "inquiry",
+      "items": [],
+      "modifications": [],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Unconfirmed specialty option requested ('gluten free')",
+        "Specialty/dietary availability unconfirmed — do not assume available"
+      ],
+      "notes": "Customer inquiry",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": true
+    },
+    {
+      "messageId": 6,
+      "rawLine": "6. 11:10 Rohit: sorry make the cupcakes 12 not 6",
+      "msgDate": "2026-12-16",
+      "msgTime": "11:10",
+      "timestamp": "2026-12-16T11:10:00",
+      "timestampMs": 1797419400000,
+      "sender": "Rohit",
+      "body": "sorry make the cupcakes 12 not 6",
+      "intent": "modification",
+      "items": [],
+      "modifications": [
+        {
+          "type": "set_quantity",
+          "product": "Cupcake",
+          "category": "item",
+          "unit": "pcs",
+          "quantity": 12,
+          "oldQuantity": null
+        }
+      ],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Order modification"
+      ],
+      "notes": "Modification to prior order",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 7,
+      "rawLine": "7. 11:45 Imran: one and a half kg red velvet, tomorrow, pickup",
+      "msgDate": "2026-12-16",
+      "msgTime": "11:45",
+      "timestamp": "2026-12-16T11:45:00",
+      "timestampMs": 1797421500000,
+      "sender": "Imran",
+      "body": "one and a half kg red velvet, tomorrow, pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 1.5,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-17",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "tomorrow",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 8,
+      "rawLine": "8. 12:20 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+      "msgDate": "2026-12-16",
+      "msgTime": "12:20",
+      "timestamp": "2026-12-16T12:20:00",
+      "timestampMs": 1797423600000,
+      "sender": "Divya",
+      "body": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Cookie Jar",
+          "category": "item",
+          "quantity": 3,
+          "unit": "jars",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 10,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-19",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Koramangala",
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "sat",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 9,
+      "rawLine": "9. 13:05 Anjali: Meera cancel my order please, plans changed",
+      "msgDate": "2026-12-16",
+      "msgTime": "13:05",
+      "timestamp": "2026-12-16T13:05:00",
+      "timestampMs": 1797426300000,
+      "sender": "Anjali",
+      "body": "Meera cancel my order please, plans changed",
+      "intent": "cancellation",
+      "items": [],
+      "modifications": [],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Cancellation requested"
+      ],
+      "notes": "Customer cancelled order",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 10,
+      "rawLine": "10. 14:30 Kiran: 1 kg chocolate cake today 7pm deliver possible?",
+      "msgDate": "2026-12-16",
+      "msgTime": "14:30",
+      "timestamp": "2026-12-16T14:30:00",
+      "timestampMs": 1797431400000,
+      "sender": "Kiran",
+      "body": "1 kg chocolate cake today 7pm deliver possible?",
+      "intent": "new_order",
+      "items": [],
+      "modifications": [],
+      "targetDate": "2026-12-16",
+      "targetTime": "19:00",
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Ambiguous item 'chocolate cake' (menu has Chocolate Truffle at ₹800/kg)"
+      ],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "today",
+      "hasUnrecognizedItems": true
+    },
+    {
+      "messageId": 11,
+      "rawLine": "11. 15:00 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+      "msgDate": "2026-12-16",
+      "msgTime": "15:00",
+      "timestamp": "2026-12-16T15:00:00",
+      "timestampMs": 1797433200000,
+      "sender": "Divya",
+      "body": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+      "intent": "duplicate",
+      "items": [
+        {
+          "product": "Cookie Jar",
+          "category": "item",
+          "quantity": 3,
+          "unit": "jars",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 10,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-19",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Koramangala",
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Duplicate of Msg #8 — not counted twice"
+      ],
+      "notes": "Identical duplicate of Msg #8; flagged for confirmation",
+      "rawDatePhrase": "sat",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 12,
+      "rawLine": "12. 16:10 Kavya: Paid 1000 advance on GPay",
+      "msgDate": "2026-12-16",
+      "msgTime": "16:10",
+      "timestamp": "2026-12-16T16:10:00",
+      "timestampMs": 1797437400000,
+      "sender": "Kavya",
+      "body": "Paid 1000 advance on GPay",
+      "intent": "payment",
+      "items": [],
+      "modifications": [],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 1000,
+      "paymentMethod": "GPay",
+      "paymentFull": false,
+      "flags": [
+        "Payment ₹1,000 via GPay"
+      ],
+      "notes": "Payment update",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 13,
+      "rawLine": "13. 17:00 Imran: Can you make it 2 kg instead?",
+      "msgDate": "2026-12-16",
+      "msgTime": "17:00",
+      "timestamp": "2026-12-16T17:00:00",
+      "timestampMs": 1797440400000,
+      "sender": "Imran",
+      "body": "Can you make it 2 kg instead?",
+      "intent": "modification",
+      "items": [],
+      "modifications": [
+        {
+          "type": "set_cake_weight",
+          "quantity": 2
+        }
+      ],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [
+        "Order modification"
+      ],
+      "notes": "Modification to prior order",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 14,
+      "rawLine": "14. 17:20 Neha: 1 kg choco truffle tomorrow pls, delivery JP Nagar",
+      "msgDate": "2026-12-16",
+      "msgTime": "17:20",
+      "timestamp": "2026-12-16T17:20:00",
+      "timestampMs": 1797441600000,
+      "sender": "Neha",
+      "body": "1 kg choco truffle tomorrow pls, delivery JP Nagar",
+      "intent": "new_order",
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 0,
+          "surchargeAmount": 0,
+          "lineTotal": 0
+        }
+      ],
+      "modifications": [],
+      "targetDate": "2026-12-17",
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "JP Nagar",
+      "paymentAmount": 0,
+      "paymentMethod": null,
+      "paymentFull": false,
+      "flags": [],
+      "notes": "Parsed order request",
+      "rawDatePhrase": "tomorrow",
+      "hasUnrecognizedItems": false
+    },
+    {
+      "messageId": 15,
+      "rawLine": "15. 17:45 Rohit: Paid full amount",
+      "msgDate": "2026-12-16",
+      "msgTime": "17:45",
+      "timestamp": "2026-12-16T17:45:00",
+      "timestampMs": 1797443100000,
+      "sender": "Rohit",
+      "body": "Paid full amount",
+      "intent": "payment",
+      "items": [],
+      "modifications": [],
+      "targetDate": null,
+      "targetTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "paymentAmount": 0,
+      "paymentMethod": "Full Settlement",
+      "paymentFull": true,
+      "flags": [
+        "Full payment settled"
+      ],
+      "notes": "Payment update",
+      "rawDatePhrase": null,
+      "hasUnrecognizedItems": false
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ORD-001",
+      "customer": "Anjali",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T09:02:00",
+      "createdAtMs": 1797411720000,
+      "createdDateDisplay": "Wed 16 Dec 09:02",
+      "updatedAt": "2026-12-16T13:05:00",
+      "sourceMessageIds": [
+        1,
+        9
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 800,
+          "surchargeAmount": 0,
+          "lineTotal": 800
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": "evening",
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "status": "Cancelled",
+      "cakeWeightKg": 1,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Cancelled",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "N/A (Cancelled)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Cancelled via Msg #9 at 13:05"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "1. 09:02 Anjali: Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+        "9. 13:05 Anjali: Meera cancel my order please, plans changed"
+      ],
+      "itemsSummary": "1 kg Chocolate Truffle",
+      "fulfillmentSummary": "Pickup",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Evening (Confirm exact time)",
+      "latestMessagePreview": "Meera cancel my order please, plans changed"
+    },
+    {
+      "orderId": "ORD-002",
+      "customer": "Rohit",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T09:15:00",
+      "createdAtMs": 1797412500000,
+      "createdDateDisplay": "Wed 16 Dec 09:15",
+      "updatedAt": "2026-12-16T17:45:00",
+      "sourceMessageIds": [
+        2,
+        6,
+        15
+      ],
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 0.5,
+          "unit": "kg",
+          "eggless": true,
+          "baseAmount": 475,
+          "surchargeAmount": 50,
+          "lineTotal": 525
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 540,
+          "surchargeAmount": 0,
+          "lineTotal": 540
+        }
+      ],
+      "deliveryDate": "2026-12-18",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "HSR",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 0.5,
+      "itemSubtotal": 1065,
+      "discountAmount": 0,
+      "discountedItemTotal": 1065,
+      "deliveryCharge": 80,
+      "totalBill": 1145,
+      "amountPaid": 1145,
+      "paymentMethod": "Full Settlement",
+      "pendingAmount": 0,
+      "paymentStatus": "FULLY PAID",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Pass (>= 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Modified Cupcake quantity to 12 (Msg #6)",
+        "Time confirmation required (no exact clock time specified)",
+        "Full payment settled (₹1,145) via Msg #15"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "2. 09:15 Rohit: need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+        "6. 11:10 Rohit: sorry make the cupcakes 12 not 6",
+        "15. 17:45 Rohit: Paid full amount"
+      ],
+      "itemsSummary": "0.5 kg Red Velvet (Eggless), 12 Cupcakes",
+      "fulfillmentSummary": "Delivery (HSR)",
+      "deliveryDateDisplay": "Fri, 18 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Paid full amount"
+    },
+    {
+      "orderId": "ORD-003",
+      "customer": "Farhan",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T09:40:00",
+      "createdAtMs": 1797414000000,
+      "createdDateDisplay": "Wed 16 Dec 09:40",
+      "updatedAt": "2026-12-16T09:40:00",
+      "sourceMessageIds": [
+        3
+      ],
+      "items": [],
+      "deliveryDate": null,
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "status": "Uncertain / Needs Clarification",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "Date Missing",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Previous order history unknown — ask customer for items, quantity, date & delivery/pickup"
+      ],
+      "warnings": [
+        "Delivery/pickup date is missing — ask customer.",
+        "Delivery vs. pickup method is missing — ask customer."
+      ],
+      "rawMessages": [
+        "3. 09:40 Farhan: Same as last time pls"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Unspecified",
+      "deliveryDateDisplay": "Unspecified",
+      "timeSlotDisplay": "Unspecified",
+      "latestMessagePreview": "Same as last time pls"
+    },
+    {
+      "orderId": "ORD-004",
+      "customer": "Kavya",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T10:05:00",
+      "createdAtMs": 1797415500000,
+      "createdDateDisplay": "Wed 16 Dec 10:05",
+      "updatedAt": "2026-12-16T16:10:00",
+      "sourceMessageIds": [
+        4,
+        12
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 2,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 1600,
+          "surchargeAmount": 0,
+          "lineTotal": 1600
+        },
+        {
+          "product": "Brownie",
+          "category": "item",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 720,
+          "surchargeAmount": 0,
+          "lineTotal": 720
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Jayanagar 4th block",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 2,
+      "itemSubtotal": 2320,
+      "discountAmount": 232,
+      "discountedItemTotal": 2088,
+      "deliveryCharge": 0,
+      "totalBill": 2088,
+      "amountPaid": 1000,
+      "paymentMethod": "GPay",
+      "pendingAmount": 1088,
+      "paymentStatus": "Partial Advance",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 10:05 AM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T10:05:00.000Z",
+      "earliestValidTimeLabel": "10:05 AM",
+      "earliestValidDateTimeLabel": "10:05 AM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Time confirmation required + 24h earliest-slot check",
+        "Paid ₹1,000 via GPay (Msg #12)"
+      ],
+      "warnings": [
+        "24h notice conditional: Delivery slot must be at or after 10:05 AM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "4. 10:05 Kavya: 2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+        "12. 16:10 Kavya: Paid 1000 advance on GPay"
+      ],
+      "itemsSummary": "2 kg Chocolate Truffle, 12 Brownies",
+      "fulfillmentSummary": "Delivery (Jayanagar 4th block)",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Paid 1000 advance on GPay"
+    },
+    {
+      "orderId": "ORD-005",
+      "customer": "Sneha",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T10:30:00",
+      "createdAtMs": 1797417000000,
+      "createdDateDisplay": "Wed 16 Dec 10:30",
+      "updatedAt": "2026-12-16T10:30:00",
+      "sourceMessageIds": [
+        5
+      ],
+      "items": [],
+      "deliveryDate": null,
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "status": "Inquiry / Availability Check",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "N/A (Inquiry)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Unconfirmed specialty option requested ('gluten free')",
+        "Specialty/dietary availability unconfirmed — do not assume available"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "5. 10:30 Sneha: Do you do gluten free?"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Unspecified",
+      "deliveryDateDisplay": "Unspecified",
+      "timeSlotDisplay": "Unspecified",
+      "latestMessagePreview": "Do you do gluten free?"
+    },
+    {
+      "orderId": "ORD-006",
+      "customer": "Imran",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T11:45:00",
+      "createdAtMs": 1797421500000,
+      "createdDateDisplay": "Wed 16 Dec 11:45",
+      "updatedAt": "2026-12-16T17:00:00",
+      "sourceMessageIds": [
+        7,
+        13
+      ],
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 2,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 1900,
+          "surchargeAmount": 0,
+          "lineTotal": 1900
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 2,
+      "itemSubtotal": 1900,
+      "discountAmount": 0,
+      "discountedItemTotal": 1900,
+      "deliveryCharge": 0,
+      "totalBill": 1900,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 1900,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 5:00 PM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T17:00:00.000Z",
+      "earliestValidTimeLabel": "5:00 PM",
+      "earliestValidDateTimeLabel": "5:00 PM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Updated Red Velvet weight to 2 kg (Msg #13)",
+        "Time confirmation required + 24h earliest-slot check"
+      ],
+      "warnings": [
+        "24h notice conditional: Pickup slot must be at or after 5:00 PM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "7. 11:45 Imran: one and a half kg red velvet, tomorrow, pickup",
+        "13. 17:00 Imran: Can you make it 2 kg instead?"
+      ],
+      "itemsSummary": "2 kg Red Velvet",
+      "fulfillmentSummary": "Pickup",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Can you make it 2 kg instead?"
+    },
+    {
+      "orderId": "ORD-007",
+      "customer": "Divya",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T12:20:00",
+      "createdAtMs": 1797423600000,
+      "createdDateDisplay": "Wed 16 Dec 12:20",
+      "updatedAt": "2026-12-16T15:00:00",
+      "sourceMessageIds": [
+        8,
+        11
+      ],
+      "items": [
+        {
+          "product": "Cookie Jar",
+          "category": "item",
+          "quantity": 3,
+          "unit": "jars",
+          "eggless": false,
+          "baseAmount": 1050,
+          "surchargeAmount": 0,
+          "lineTotal": 1050
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 10,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 470,
+          "surchargeAmount": 0,
+          "lineTotal": 470
+        }
+      ],
+      "deliveryDate": "2026-12-19",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Koramangala",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 1520,
+      "discountAmount": 0,
+      "discountedItemTotal": 1520,
+      "deliveryCharge": 0,
+      "totalBill": 1520,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 1520,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Pass (>= 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": true,
+      "duplicateMessageIds": [
+        11
+      ],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Duplicate Msg #11 ignored (matches Msg #8)",
+        "Time confirmation required (no exact clock time specified)"
+      ],
+      "warnings": [
+        "Duplicate WhatsApp message detected — verify single order before baking."
+      ],
+      "rawMessages": [
+        "8. 12:20 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+        "11. 15:00 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+      ],
+      "itemsSummary": "3 Cookie Jars, 10 Cupcakes",
+      "fulfillmentSummary": "Delivery (Koramangala)",
+      "deliveryDateDisplay": "Sat, 19 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+    },
+    {
+      "orderId": "ORD-008",
+      "customer": "Kiran",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T14:30:00",
+      "createdAtMs": 1797431400000,
+      "createdDateDisplay": "Wed 16 Dec 14:30",
+      "updatedAt": "2026-12-16T14:30:00",
+      "sourceMessageIds": [
+        10
+      ],
+      "items": [],
+      "deliveryDate": "2026-12-16",
+      "deliveryTime": "19:00",
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": null,
+      "status": "Rejected (24h Notice)",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "Rejected (4.5h < 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Ambiguous item 'chocolate cake' (menu has Chocolate Truffle at ₹800/kg)",
+        "Same-day / <24h notice (4.5 hours between 2:30 PM on 16 Dec and 7:00 PM on 16 Dec)."
+      ],
+      "warnings": [
+        "Same-day / <24h notice (4.5 hours between 2:30 PM on 16 Dec and 7:00 PM on 16 Dec)."
+      ],
+      "rawMessages": [
+        "10. 14:30 Kiran: 1 kg chocolate cake today 7pm deliver possible?"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Delivery",
+      "deliveryDateDisplay": "Wed, 16 Dec 2026",
+      "timeSlotDisplay": "7:00 PM",
+      "latestMessagePreview": "1 kg chocolate cake today 7pm deliver possible?"
+    },
+    {
+      "orderId": "ORD-009",
+      "customer": "Neha",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T17:20:00",
+      "createdAtMs": 1797441600000,
+      "createdDateDisplay": "Wed 16 Dec 17:20",
+      "updatedAt": "2026-12-16T17:20:00",
+      "sourceMessageIds": [
+        14
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 800,
+          "surchargeAmount": 0,
+          "lineTotal": 800
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "JP Nagar",
+      "status": "Pending Capacity Confirmation",
+      "cakeWeightKg": 1,
+      "itemSubtotal": 800,
+      "discountAmount": 0,
+      "discountedItemTotal": 800,
+      "deliveryCharge": 80,
+      "totalBill": 880,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 880,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 5:20 PM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T17:20:00.000Z",
+      "earliestValidTimeLabel": "5:20 PM",
+      "earliestValidDateTimeLabel": "5:20 PM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": true,
+      "suggestedRescheduleDates": [
+        "Fri, 18 Dec 2026 (3.5 kg free)",
+        "Sat, 19 Dec 2026 (4 kg free)"
+      ],
+      "flags": [
+        "Time confirmation required + 24h earliest-slot check",
+        "Capacity overflow (+1 kg) — confirm reschedule"
+      ],
+      "warnings": [
+        "Capacity overflow (+1 kg): Thu, 17 Dec 2026 exceeds 4 kg limit (5 / 4 kg). Suggest rescheduling to Fri, 18 Dec 2026 (3.5 kg free) or Sat, 19 Dec 2026 (4 kg free).",
+        "24h notice conditional: Delivery slot must be at or after 5:20 PM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "14. 17:20 Neha: 1 kg choco truffle tomorrow pls, delivery JP Nagar"
+      ],
+      "itemsSummary": "1 kg Chocolate Truffle",
+      "fulfillmentSummary": "Delivery (JP Nagar)",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "1 kg choco truffle tomorrow pls, delivery JP Nagar"
+    }
+  ],
+  "activeOrders": [
+    {
+      "orderId": "ORD-002",
+      "customer": "Rohit",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T09:15:00",
+      "createdAtMs": 1797412500000,
+      "createdDateDisplay": "Wed 16 Dec 09:15",
+      "updatedAt": "2026-12-16T17:45:00",
+      "sourceMessageIds": [
+        2,
+        6,
+        15
+      ],
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 0.5,
+          "unit": "kg",
+          "eggless": true,
+          "baseAmount": 475,
+          "surchargeAmount": 50,
+          "lineTotal": 525
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 540,
+          "surchargeAmount": 0,
+          "lineTotal": 540
+        }
+      ],
+      "deliveryDate": "2026-12-18",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "HSR",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 0.5,
+      "itemSubtotal": 1065,
+      "discountAmount": 0,
+      "discountedItemTotal": 1065,
+      "deliveryCharge": 80,
+      "totalBill": 1145,
+      "amountPaid": 1145,
+      "paymentMethod": "Full Settlement",
+      "pendingAmount": 0,
+      "paymentStatus": "FULLY PAID",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Pass (>= 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Modified Cupcake quantity to 12 (Msg #6)",
+        "Time confirmation required (no exact clock time specified)",
+        "Full payment settled (₹1,145) via Msg #15"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "2. 09:15 Rohit: need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+        "6. 11:10 Rohit: sorry make the cupcakes 12 not 6",
+        "15. 17:45 Rohit: Paid full amount"
+      ],
+      "itemsSummary": "0.5 kg Red Velvet (Eggless), 12 Cupcakes",
+      "fulfillmentSummary": "Delivery (HSR)",
+      "deliveryDateDisplay": "Fri, 18 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Paid full amount"
+    },
+    {
+      "orderId": "ORD-004",
+      "customer": "Kavya",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T10:05:00",
+      "createdAtMs": 1797415500000,
+      "createdDateDisplay": "Wed 16 Dec 10:05",
+      "updatedAt": "2026-12-16T16:10:00",
+      "sourceMessageIds": [
+        4,
+        12
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 2,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 1600,
+          "surchargeAmount": 0,
+          "lineTotal": 1600
+        },
+        {
+          "product": "Brownie",
+          "category": "item",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 720,
+          "surchargeAmount": 0,
+          "lineTotal": 720
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Jayanagar 4th block",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 2,
+      "itemSubtotal": 2320,
+      "discountAmount": 232,
+      "discountedItemTotal": 2088,
+      "deliveryCharge": 0,
+      "totalBill": 2088,
+      "amountPaid": 1000,
+      "paymentMethod": "GPay",
+      "pendingAmount": 1088,
+      "paymentStatus": "Partial Advance",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 10:05 AM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T10:05:00.000Z",
+      "earliestValidTimeLabel": "10:05 AM",
+      "earliestValidDateTimeLabel": "10:05 AM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Time confirmation required + 24h earliest-slot check",
+        "Paid ₹1,000 via GPay (Msg #12)"
+      ],
+      "warnings": [
+        "24h notice conditional: Delivery slot must be at or after 10:05 AM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "4. 10:05 Kavya: 2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+        "12. 16:10 Kavya: Paid 1000 advance on GPay"
+      ],
+      "itemsSummary": "2 kg Chocolate Truffle, 12 Brownies",
+      "fulfillmentSummary": "Delivery (Jayanagar 4th block)",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Paid 1000 advance on GPay"
+    },
+    {
+      "orderId": "ORD-006",
+      "customer": "Imran",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T11:45:00",
+      "createdAtMs": 1797421500000,
+      "createdDateDisplay": "Wed 16 Dec 11:45",
+      "updatedAt": "2026-12-16T17:00:00",
+      "sourceMessageIds": [
+        7,
+        13
+      ],
+      "items": [
+        {
+          "product": "Red Velvet",
+          "category": "cake",
+          "quantity": 2,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 1900,
+          "surchargeAmount": 0,
+          "lineTotal": 1900
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 2,
+      "itemSubtotal": 1900,
+      "discountAmount": 0,
+      "discountedItemTotal": 1900,
+      "deliveryCharge": 0,
+      "totalBill": 1900,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 1900,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 5:00 PM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T17:00:00.000Z",
+      "earliestValidTimeLabel": "5:00 PM",
+      "earliestValidDateTimeLabel": "5:00 PM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Updated Red Velvet weight to 2 kg (Msg #13)",
+        "Time confirmation required + 24h earliest-slot check"
+      ],
+      "warnings": [
+        "24h notice conditional: Pickup slot must be at or after 5:00 PM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "7. 11:45 Imran: one and a half kg red velvet, tomorrow, pickup",
+        "13. 17:00 Imran: Can you make it 2 kg instead?"
+      ],
+      "itemsSummary": "2 kg Red Velvet",
+      "fulfillmentSummary": "Pickup",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "Can you make it 2 kg instead?"
+    },
+    {
+      "orderId": "ORD-007",
+      "customer": "Divya",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T12:20:00",
+      "createdAtMs": 1797423600000,
+      "createdDateDisplay": "Wed 16 Dec 12:20",
+      "updatedAt": "2026-12-16T15:00:00",
+      "sourceMessageIds": [
+        8,
+        11
+      ],
+      "items": [
+        {
+          "product": "Cookie Jar",
+          "category": "item",
+          "quantity": 3,
+          "unit": "jars",
+          "eggless": false,
+          "baseAmount": 1050,
+          "surchargeAmount": 0,
+          "lineTotal": 1050
+        },
+        {
+          "product": "Cupcake",
+          "category": "item",
+          "quantity": 10,
+          "unit": "pcs",
+          "eggless": false,
+          "baseAmount": 470,
+          "surchargeAmount": 0,
+          "lineTotal": 470
+        }
+      ],
+      "deliveryDate": "2026-12-19",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "Koramangala",
+      "status": "Confirmed (Time Needed)",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 1520,
+      "discountAmount": 0,
+      "discountedItemTotal": 1520,
+      "deliveryCharge": 0,
+      "totalBill": 1520,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 1520,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Pass (>= 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": true,
+      "duplicateMessageIds": [
+        11
+      ],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Duplicate Msg #11 ignored (matches Msg #8)",
+        "Time confirmation required (no exact clock time specified)"
+      ],
+      "warnings": [
+        "Duplicate WhatsApp message detected — verify single order before baking."
+      ],
+      "rawMessages": [
+        "8. 12:20 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+        "11. 15:00 Divya: 3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+      ],
+      "itemsSummary": "3 Cookie Jars, 10 Cupcakes",
+      "fulfillmentSummary": "Delivery (Koramangala)",
+      "deliveryDateDisplay": "Sat, 19 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+    },
+    {
+      "orderId": "ORD-009",
+      "customer": "Neha",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T17:20:00",
+      "createdAtMs": 1797441600000,
+      "createdDateDisplay": "Wed 16 Dec 17:20",
+      "updatedAt": "2026-12-16T17:20:00",
+      "sourceMessageIds": [
+        14
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 800,
+          "surchargeAmount": 0,
+          "lineTotal": 800
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": "JP Nagar",
+      "status": "Pending Capacity Confirmation",
+      "cakeWeightKg": 1,
+      "itemSubtotal": 800,
+      "discountAmount": 0,
+      "discountedItemTotal": 800,
+      "deliveryCharge": 80,
+      "totalBill": 880,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 880,
+      "paymentStatus": "Unpaid",
+      "needsTimeConfirmation": true,
+      "noticeStatus": "Conditional (>= 5:20 PM on 17 Dec)",
+      "earliestValidIso": "2026-12-17T17:20:00.000Z",
+      "earliestValidTimeLabel": "5:20 PM",
+      "earliestValidDateTimeLabel": "5:20 PM on 17 Dec",
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": true,
+      "suggestedRescheduleDates": [
+        "Fri, 18 Dec 2026 (3.5 kg free)",
+        "Sat, 19 Dec 2026 (4 kg free)"
+      ],
+      "flags": [
+        "Time confirmation required + 24h earliest-slot check",
+        "Capacity overflow (+1 kg) — confirm reschedule"
+      ],
+      "warnings": [
+        "Capacity overflow (+1 kg): Thu, 17 Dec 2026 exceeds 4 kg limit (5 / 4 kg). Suggest rescheduling to Fri, 18 Dec 2026 (3.5 kg free) or Sat, 19 Dec 2026 (4 kg free).",
+        "24h notice conditional: Delivery slot must be at or after 5:20 PM on 17 Dec 2026."
+      ],
+      "rawMessages": [
+        "14. 17:20 Neha: 1 kg choco truffle tomorrow pls, delivery JP Nagar"
+      ],
+      "itemsSummary": "1 kg Chocolate Truffle",
+      "fulfillmentSummary": "Delivery (JP Nagar)",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Time confirmation needed",
+      "latestMessagePreview": "1 kg choco truffle tomorrow pls, delivery JP Nagar"
+    }
+  ],
+  "uncertainOrInactiveOrders": [
+    {
+      "orderId": "ORD-001",
+      "customer": "Anjali",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T09:02:00",
+      "createdAtMs": 1797411720000,
+      "createdDateDisplay": "Wed 16 Dec 09:02",
+      "updatedAt": "2026-12-16T13:05:00",
+      "sourceMessageIds": [
+        1,
+        9
+      ],
+      "items": [
+        {
+          "product": "Chocolate Truffle",
+          "category": "cake",
+          "quantity": 1,
+          "unit": "kg",
+          "eggless": false,
+          "baseAmount": 800,
+          "surchargeAmount": 0,
+          "lineTotal": 800
+        }
+      ],
+      "deliveryDate": "2026-12-17",
+      "deliveryTime": null,
+      "timeWindow": "evening",
+      "fulfillmentMethod": "Pickup",
+      "deliveryLocation": null,
+      "status": "Cancelled",
+      "cakeWeightKg": 1,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Cancelled",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "N/A (Cancelled)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Cancelled via Msg #9 at 13:05"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "1. 09:02 Anjali: Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+        "9. 13:05 Anjali: Meera cancel my order please, plans changed"
+      ],
+      "itemsSummary": "1 kg Chocolate Truffle",
+      "fulfillmentSummary": "Pickup",
+      "deliveryDateDisplay": "Thu, 17 Dec 2026",
+      "timeSlotDisplay": "Evening (Confirm exact time)",
+      "latestMessagePreview": "Meera cancel my order please, plans changed"
+    },
+    {
+      "orderId": "ORD-003",
+      "customer": "Farhan",
+      "isRepeatCustomer": true,
+      "createdAt": "2026-12-16T09:40:00",
+      "createdAtMs": 1797414000000,
+      "createdDateDisplay": "Wed 16 Dec 09:40",
+      "updatedAt": "2026-12-16T09:40:00",
+      "sourceMessageIds": [
+        3
+      ],
+      "items": [],
+      "deliveryDate": null,
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "status": "Uncertain / Needs Clarification",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "Date Missing",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Previous order history unknown — ask customer for items, quantity, date & delivery/pickup"
+      ],
+      "warnings": [
+        "Delivery/pickup date is missing — ask customer.",
+        "Delivery vs. pickup method is missing — ask customer."
+      ],
+      "rawMessages": [
+        "3. 09:40 Farhan: Same as last time pls"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Unspecified",
+      "deliveryDateDisplay": "Unspecified",
+      "timeSlotDisplay": "Unspecified",
+      "latestMessagePreview": "Same as last time pls"
+    },
+    {
+      "orderId": "ORD-005",
+      "customer": "Sneha",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T10:30:00",
+      "createdAtMs": 1797417000000,
+      "createdDateDisplay": "Wed 16 Dec 10:30",
+      "updatedAt": "2026-12-16T10:30:00",
+      "sourceMessageIds": [
+        5
+      ],
+      "items": [],
+      "deliveryDate": null,
+      "deliveryTime": null,
+      "timeWindow": null,
+      "fulfillmentMethod": null,
+      "deliveryLocation": null,
+      "status": "Inquiry / Availability Check",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "N/A (Inquiry)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Unconfirmed specialty option requested ('gluten free')",
+        "Specialty/dietary availability unconfirmed — do not assume available"
+      ],
+      "warnings": [],
+      "rawMessages": [
+        "5. 10:30 Sneha: Do you do gluten free?"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Unspecified",
+      "deliveryDateDisplay": "Unspecified",
+      "timeSlotDisplay": "Unspecified",
+      "latestMessagePreview": "Do you do gluten free?"
+    },
+    {
+      "orderId": "ORD-008",
+      "customer": "Kiran",
+      "isRepeatCustomer": false,
+      "createdAt": "2026-12-16T14:30:00",
+      "createdAtMs": 1797431400000,
+      "createdDateDisplay": "Wed 16 Dec 14:30",
+      "updatedAt": "2026-12-16T14:30:00",
+      "sourceMessageIds": [
+        10
+      ],
+      "items": [],
+      "deliveryDate": "2026-12-16",
+      "deliveryTime": "19:00",
+      "timeWindow": null,
+      "fulfillmentMethod": "Delivery",
+      "deliveryLocation": null,
+      "status": "Rejected (24h Notice)",
+      "cakeWeightKg": 0,
+      "itemSubtotal": 0,
+      "discountAmount": 0,
+      "discountedItemTotal": 0,
+      "deliveryCharge": 0,
+      "totalBill": 0,
+      "amountPaid": 0,
+      "paymentMethod": null,
+      "pendingAmount": 0,
+      "paymentStatus": "Not Billable",
+      "needsTimeConfirmation": false,
+      "noticeStatus": "Rejected (4.5h < 24h)",
+      "earliestValidIso": null,
+      "earliestValidTimeLabel": null,
+      "earliestValidDateTimeLabel": null,
+      "duplicateFlagged": false,
+      "duplicateMessageIds": [],
+      "capacityOverflowFlag": false,
+      "suggestedRescheduleDates": [],
+      "flags": [
+        "Ambiguous item 'chocolate cake' (menu has Chocolate Truffle at ₹800/kg)",
+        "Same-day / <24h notice (4.5 hours between 2:30 PM on 16 Dec and 7:00 PM on 16 Dec)."
+      ],
+      "warnings": [
+        "Same-day / <24h notice (4.5 hours between 2:30 PM on 16 Dec and 7:00 PM on 16 Dec)."
+      ],
+      "rawMessages": [
+        "10. 14:30 Kiran: 1 kg chocolate cake today 7pm deliver possible?"
+      ],
+      "itemsSummary": "—",
+      "fulfillmentSummary": "Delivery",
+      "deliveryDateDisplay": "Wed, 16 Dec 2026",
+      "timeSlotDisplay": "7:00 PM",
+      "latestMessagePreview": "1 kg chocolate cake today 7pm deliver possible?"
+    }
+  ],
+  "bakingPlans": [
+    {
+      "bakingDate": "2026-12-17",
+      "dayLabel": "Thu, 17 Dec 2026",
+      "shortLabel": "Thu 17 Dec",
+      "orders": [
+        {
+          "orderId": "ORD-004",
+          "customer": "Kavya",
+          "itemsSummary": "2 kg Chocolate Truffle, 12 Brownies",
+          "cakeWeightKg": 2,
+          "fulfillmentSummary": "Delivery (Jayanagar 4th block)",
+          "deliveryTime": null,
+          "status": "Confirmed (Time Needed)",
+          "noticeStatus": "Conditional (>= 10:05 AM on 17 Dec)",
+          "capacityOverflowFlag": false,
+          "needsTimeConfirmation": true
+        },
+        {
+          "orderId": "ORD-006",
+          "customer": "Imran",
+          "itemsSummary": "2 kg Red Velvet",
+          "cakeWeightKg": 2,
+          "fulfillmentSummary": "Pickup",
+          "deliveryTime": null,
+          "status": "Confirmed (Time Needed)",
+          "noticeStatus": "Conditional (>= 5:00 PM on 17 Dec)",
+          "capacityOverflowFlag": false,
+          "needsTimeConfirmation": true
+        },
+        {
+          "orderId": "ORD-009",
+          "customer": "Neha",
+          "itemsSummary": "1 kg Chocolate Truffle",
+          "cakeWeightKg": 1,
+          "fulfillmentSummary": "Delivery (JP Nagar)",
+          "deliveryTime": null,
+          "status": "Pending Capacity Confirmation",
+          "noticeStatus": "Conditional (>= 5:20 PM on 17 Dec)",
+          "capacityOverflowFlag": true,
+          "needsTimeConfirmation": true
+        }
+      ],
+      "totalCakeKg": 5,
+      "maxCapacityKg": 4,
+      "withinCapacityKg": 4,
+      "overflowKg": 1,
+      "remainingCapacityKg": 0,
+      "utilizationPct": 125,
+      "isOverCapacity": true,
+      "browniesCount": 12,
+      "cupcakesCount": 0,
+      "cookieJarsCount": 0,
+      "timeConfirmationsNeeded": 3,
+      "suggestedAlternativeDates": [
+        "Fri, 18 Dec 2026 (3.5 kg free)",
+        "Sat, 19 Dec 2026 (4 kg free)"
+      ],
+      "warnings": [
+        "OVER CAPACITY (+1 kg overflow): 5 kg demand vs 4 kg limit. Flagged: Neha (1 kg). Suggest rescheduling excess order to Fri, 18 Dec 2026 (3.5 kg free) or Sat, 19 Dec 2026 (4 kg free).",
+        "Kavya: Confirm slot ≥ 10:05 AM (24h notice rule).",
+        "Imran: Confirm slot ≥ 5:00 PM (24h notice rule).",
+        "Neha: Confirm slot ≥ 5:20 PM (24h notice rule)."
+      ]
+    },
+    {
+      "bakingDate": "2026-12-18",
+      "dayLabel": "Fri, 18 Dec 2026",
+      "shortLabel": "Fri 18 Dec",
+      "orders": [
+        {
+          "orderId": "ORD-002",
+          "customer": "Rohit",
+          "itemsSummary": "0.5 kg Red Velvet (Eggless), 12 Cupcakes",
+          "cakeWeightKg": 0.5,
+          "fulfillmentSummary": "Delivery (HSR)",
+          "deliveryTime": null,
+          "status": "Confirmed (Time Needed)",
+          "noticeStatus": "Pass (>= 24h)",
+          "capacityOverflowFlag": false,
+          "needsTimeConfirmation": true
+        }
+      ],
+      "totalCakeKg": 0.5,
+      "maxCapacityKg": 4,
+      "withinCapacityKg": 0.5,
+      "overflowKg": 0,
+      "remainingCapacityKg": 3.5,
+      "utilizationPct": 12.5,
+      "isOverCapacity": false,
+      "browniesCount": 0,
+      "cupcakesCount": 12,
+      "cookieJarsCount": 0,
+      "timeConfirmationsNeeded": 1,
+      "suggestedAlternativeDates": [],
+      "warnings": [
+        "Rohit: Time confirmation needed."
+      ]
+    },
+    {
+      "bakingDate": "2026-12-19",
+      "dayLabel": "Sat, 19 Dec 2026",
+      "shortLabel": "Sat 19 Dec",
+      "orders": [
+        {
+          "orderId": "ORD-007",
+          "customer": "Divya",
+          "itemsSummary": "3 Cookie Jars, 10 Cupcakes",
+          "cakeWeightKg": 0,
+          "fulfillmentSummary": "Delivery (Koramangala)",
+          "deliveryTime": null,
+          "status": "Confirmed (Time Needed)",
+          "noticeStatus": "Pass (>= 24h)",
+          "capacityOverflowFlag": false,
+          "needsTimeConfirmation": true
+        }
+      ],
+      "totalCakeKg": 0,
+      "maxCapacityKg": 4,
+      "withinCapacityKg": 0,
+      "overflowKg": 0,
+      "remainingCapacityKg": 4,
+      "utilizationPct": 0,
+      "isOverCapacity": false,
+      "browniesCount": 0,
+      "cupcakesCount": 10,
+      "cookieJarsCount": 3,
+      "timeConfirmationsNeeded": 1,
+      "suggestedAlternativeDates": [],
+      "warnings": [
+        "Divya: Time confirmation needed.",
+        "Divya: Duplicate message flagged — confirm 1x order only."
+      ]
+    }
+  ],
+  "replies": [
+    {
+      "customer": "Farhan",
+      "latestMessageId": 3,
+      "latestTimestamp": "2026-12-16T09:40:00",
+      "latestTimeDisplay": "Wed 16 Dec 09:40",
+      "statusCategory": "Uncertain / Needs Clarification",
+      "paymentStatus": "Not Billable",
+      "reasonSummary": "Previous order unknown — clarify details",
+      "replyText": "Hi Farhan, lovely to hear from you! I don't have your previous order details pulled up here—could you please confirm the item(s), weight/quantity, preferred date & time (24h advance notice), and whether it's pickup or delivery (with your 10% repeat-customer discount applied once confirmed)?",
+      "messageKey": "farhan::3::2026-12-16T09:40:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Sneha",
+      "latestMessageId": 5,
+      "latestTimestamp": "2026-12-16T10:30:00",
+      "latestTimeDisplay": "Wed 16 Dec 10:30",
+      "statusCategory": "Inquiry / Availability Check",
+      "paymentStatus": "Not Billable",
+      "reasonSummary": "Gluten-free / dietary availability check",
+      "replyText": "Hi Sneha, thanks for messaging! Let me check ingredient availability before confirming gluten-free options—I don't want to assume without verifying. Could you share which item, quantity, and date you're looking for so I can confirm?",
+      "messageKey": "sneha::5::2026-12-16T10:30:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Anjali",
+      "latestMessageId": 9,
+      "latestTimestamp": "2026-12-16T13:05:00",
+      "latestTimeDisplay": "Wed 16 Dec 13:05",
+      "statusCategory": "Cancelled",
+      "paymentStatus": "Cancelled",
+      "reasonSummary": "Order cancelled",
+      "replyText": "Hi Anjali, your order (1 kg Chocolate Truffle) for Thu 17 Dec has been cancelled as requested. No problem at all—please feel free to message anytime for future orders!",
+      "messageKey": "anjali::9::2026-12-16T13:05:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Kiran",
+      "latestMessageId": 10,
+      "latestTimestamp": "2026-12-16T14:30:00",
+      "latestTimeDisplay": "Wed 16 Dec 14:30",
+      "statusCategory": "Rejected (24h Notice)",
+      "paymentStatus": "Not Billable",
+      "reasonSummary": "Same-day (<24h) order declined",
+      "replyText": "Hi Kiran, thanks for reaching out! Unfortunately we require at least 24 hours' advance notice for cake orders, so we can't fulfill a same-day request for today. If you'd like to order for tomorrow afternoon/evening or a later date (Chocolate Truffle ₹800/kg or Red Velvet ₹950/kg), I'd be happy to help!",
+      "messageKey": "kiran::10::2026-12-16T14:30:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Divya",
+      "latestMessageId": 11,
+      "latestTimestamp": "2026-12-16T15:00:00",
+      "latestTimeDisplay": "Wed 16 Dec 15:00",
+      "statusCategory": "Confirmed (Time Needed)",
+      "paymentStatus": "Unpaid",
+      "reasonSummary": "Confirm duplicate message + Confirm exact time",
+      "replyText": "Hi Divya, noted your order for 3 Cookie Jars, 10 Cupcakes on Sat 19 Dec (delivery to Koramangala). Total: ₹1,520, free delivery. Please confirm this is for 1 order only (we received two identical messages) and share your preferred delivery time.",
+      "messageKey": "divya::11::2026-12-16T15:00:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Kavya",
+      "latestMessageId": 12,
+      "latestTimestamp": "2026-12-16T16:10:00",
+      "latestTimeDisplay": "Wed 16 Dec 16:10",
+      "statusCategory": "Confirmed (Time Needed)",
+      "paymentStatus": "Partial Advance",
+      "reasonSummary": "Acknowledge advance payment + Confirm time >= 24h window",
+      "replyText": "Hi Kavya, noted your order for 2 kg Chocolate Truffle, 12 Brownies on Thu 17 Dec (delivery to Jayanagar 4th block). Total: ₹2,088, incl. 10% repeat discount (-₹232), free delivery, received ₹1,000 via GPay, balance ₹1,088. Please confirm your preferred delivery time at or after 10:05 AM on Thu 17 Dec (24h notice rule).",
+      "messageKey": "kavya::12::2026-12-16T16:10:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Imran",
+      "latestMessageId": 13,
+      "latestTimestamp": "2026-12-16T17:00:00",
+      "latestTimeDisplay": "Wed 16 Dec 17:00",
+      "statusCategory": "Confirmed (Time Needed)",
+      "paymentStatus": "Unpaid",
+      "reasonSummary": "Confirm time >= 24h window",
+      "replyText": "Hi Imran, noted your order for 2 kg Red Velvet on Thu 17 Dec (pickup). Total: ₹1,900. Please confirm your preferred pickup time at or after 5:00 PM on Thu 17 Dec (24h notice rule).",
+      "messageKey": "imran::13::2026-12-16T17:00:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Neha",
+      "latestMessageId": 14,
+      "latestTimestamp": "2026-12-16T17:20:00",
+      "latestTimeDisplay": "Wed 16 Dec 17:20",
+      "statusCategory": "Pending Capacity Confirmation",
+      "paymentStatus": "Unpaid",
+      "reasonSummary": "Capacity full on Thursday — request reschedule",
+      "replyText": "Hi Neha, thanks for reaching out for 1 kg Chocolate Truffle (delivery to JP Nagar, Total: ₹880 incl. ₹80 delivery). However, our Thu 17 Dec 4 kg baking capacity is already full! Would Fri, 18 Dec 2026 or Sat, 19 Dec 2026 work for you instead? (Please also share your preferred delivery time—note our 24h notice rule requires 5:20 PM or later if a Thursday slot opens.)",
+      "messageKey": "neha::14::2026-12-16T17:20:00",
+      "isAnswered": false
+    },
+    {
+      "customer": "Rohit",
+      "latestMessageId": 15,
+      "latestTimestamp": "2026-12-16T17:45:00",
+      "latestTimeDisplay": "Wed 16 Dec 17:45",
+      "statusCategory": "Confirmed (Time Needed)",
+      "paymentStatus": "FULLY PAID",
+      "reasonSummary": "Confirm full payment (no payment ask) + Confirm exact time",
+      "replyText": "Hi Rohit, thank you—we received your full payment of ₹1,145 (₹0 balance due)! Noted your updated order for 0.5 kg Red Velvet (Eggless), 12 Cupcakes on Fri 18 Dec (delivery to HSR). Please share your preferred delivery time.",
+      "messageKey": "rohit::15::2026-12-16T17:45:00",
+      "isAnswered": false
+    }
+  ],
+  "metrics": {
+    "totalMessages": 15,
+    "activeOrdersCount": 5,
+    "confirmedOrdersCount": 4,
+    "pendingCapacityCount": 1,
+    "uncertainOrInactiveCount": 4,
+    "timeConfirmationsNeeded": 5,
+    "activeOrderValue": 7533,
+    "amountPaid": 2145,
+    "amountPending": 5388,
+    "totalDiscount": 232,
+    "totalCakeKg": 5.5,
+    "thursdayCakeDemandKg": 5,
+    "thursdayCapacityKg": 4,
+    "thursdayOverflowKg": 1,
+    "capacityWarningsCount": 1,
+    "unansweredReplies": 9,
+    "totalReplies": 9
+  },
+  "charts": {
+    "dailyCapacity": [
+      {
+        "date": "Thu 17 Dec",
+        "withinCapacityKg": 4,
+        "overflowKg": 1,
+        "totalCakeKg": 5,
+        "capacityLimitKg": 4,
+        "brownies": 12,
+        "cupcakes": 0,
+        "cookieJars": 0
+      },
+      {
+        "date": "Fri 18 Dec",
+        "withinCapacityKg": 0.5,
+        "overflowKg": 0,
+        "totalCakeKg": 0.5,
+        "capacityLimitKg": 4,
+        "brownies": 0,
+        "cupcakes": 12,
+        "cookieJars": 0
+      },
+      {
+        "date": "Sat 19 Dec",
+        "withinCapacityKg": 0,
+        "overflowKg": 0,
+        "totalCakeKg": 0,
+        "capacityLimitKg": 4,
+        "brownies": 0,
+        "cupcakes": 10,
+        "cookieJars": 3
+      }
+    ],
+    "customerBilling": [
+      {
+        "customer": "Rohit",
+        "totalBill": 1145,
+        "amountPaid": 1145,
+        "pendingAmount": 0,
+        "status": "Confirmed (Time Needed)"
+      },
+      {
+        "customer": "Kavya",
+        "totalBill": 2088,
+        "amountPaid": 1000,
+        "pendingAmount": 1088,
+        "status": "Confirmed (Time Needed)"
+      },
+      {
+        "customer": "Imran",
+        "totalBill": 1900,
+        "amountPaid": 0,
+        "pendingAmount": 1900,
+        "status": "Confirmed (Time Needed)"
+      },
+      {
+        "customer": "Divya",
+        "totalBill": 1520,
+        "amountPaid": 0,
+        "pendingAmount": 1520,
+        "status": "Confirmed (Time Needed)"
+      },
+      {
+        "customer": "Neha",
+        "totalBill": 880,
+        "amountPaid": 0,
+        "pendingAmount": 880,
+        "status": "Pending Capacity Confirmation"
+      }
+    ],
+    "orderStatusBreakdown": [
+      {
+        "name": "Confirmed (Time Needed)",
+        "value": 4,
+        "color": "#2563EB"
+      },
+      {
+        "name": "Pending Capacity",
+        "value": 1,
+        "color": "#DC2626"
+      },
+      {
+        "name": "Uncertain / Inquiry",
+        "value": 2,
+        "color": "#D97706"
+      },
+      {
+        "name": "Cancelled / Rejected",
+        "value": 2,
+        "color": "#64748B"
+      }
+    ],
+    "paymentSplit": [
+      {
+        "name": "Paid",
+        "value": 2145,
+        "color": "#16A34A"
+      },
+      {
+        "name": "Pending",
+        "value": 5388,
+        "color": "#D97706"
+      }
+    ]
+  },
+  "assumptions": [
+    "Cupcake bundle pricing applies packs of 6 at ₹270 plus ₹50 per extra cupcake (e.g., 10 cupcakes = ₹470; 12 cupcakes = ₹540).",
+    "Repeat customer 10% discount (Anjali, Farhan, Kavya) applies to item subtotals before evaluating the ₹1,500 free-delivery threshold.",
+    "Daily 4 kg baking capacity tracks cake weights (Chocolate Truffle and Red Velvet in 0.5 kg increments); brownies, cupcakes, and cookie jars are tracked separately.",
+    "Excess cake orders beyond 4 kg/day (Neha 1 kg on Thursday) are never silently dropped or auto-confirmed—they are flagged as Pending Capacity Confirmation with rescheduling options.",
+    "Next-day orders without an exact clock time are checked against the 24-hour rule from their latest item/date confirmation timestamp and flagged for slot confirmation.",
+    "Same-day or <24-hour requests (Kiran), cancellations (Anjali), unknown history references (Farhan), and dietary inquiries (Sneha) are kept separate from active bills and baking capacity.",
+    "Identical duplicate messages (Divya #8 and #11) are counted once and flagged for confirmation."
+  ]
+}
